@@ -10,7 +10,7 @@ Written in **Vala** and compiled directly to a compact native binary via `valac`
 
 We are all familiar with classic file managers like Midnight Commander (`mc`), Nautilus, Total Commander, Norton Commander, and Volkov Commander, along with many other legendary tools. This project brings together the best features from all of them: instant keyboard navigation, a true embedded terminal drawer, robust dual-pane file operations, and a modern GNOME HIG design.
 
-<img alt="Screenshot From 2026-12-20 15-21-13" src="https://github.com/user-attachments/assets/acc847a8-a28d-4f6d-9aae-9a8a46f19f73" />
+<img alt="Screenshot From 2026-12-20 15-24-10" src="https://github.com/user-attachments/assets/1653de2a-955e-43dd-be1d-b3a3a68415b5" />
 
 ## Key Features
 
